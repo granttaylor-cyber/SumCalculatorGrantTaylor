@@ -1,0 +1,19 @@
+# Program: SumCalculator.py
+
+# 1. Get input from the user
+user_input = input("Enter a positive integer: ")
+user_limit = int(user_input)
+
+# 2. Set up variables
+total_sum = 0
+current_number = 0
+
+# 3. Loop until the counter reaches the limit
+while current_number <= user_limit:
+    # Add number to total
+    total_sum = total_sum + current_number
+    # Increment the counter
+    current_number = current_number + 1
+
+# 4. Show result
+print(f"The sum of the numbers from 0 to {user_limit} is: {total_sum}")
